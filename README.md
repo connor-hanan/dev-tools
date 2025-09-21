@@ -2,6 +2,18 @@
 
 A collection of development utilities and productivity tools designed for data engineers, DevOps practitioners, and remote developers. These tools solve common workflow pain points and enhance productivity during development sessions.
 
+## Repo Structure
+
+```bash
+dev-tools/
+   ├── PowerShell/
+   │   └── DevMode/
+   │       ├── DevMode.psm1
+   │       ├── DevMode.psd1
+   ├── README.md
+   └── LICENSE
+```
+
 ## 🛠️ Available Tools
 
 ### PowerShell Modules
